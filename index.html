@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LINDA's - Moda femenina elegante. Trajes, sacos y pantalones de la mejor calidad">
+    <title>LINDA's | Moda Femenina Elegante</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👗</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación Sticky -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">👗</span>
+                <span class="logo-text">LINDA's</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#coleccion" class="nav-link">Colección</a></li>
+                <li><a href="#categorias" class="nav-link">Categorías</a></li>
+                <li><a href="#ofertas" class="nav-link">Ofertas</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#contacto" class="nav-link btn-cta">Tienda Online</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1 class="hero-title">✨ Elegancia en Cada Detalle ✨</h1>
+            <p class="subtitle">Descubre nuestra exclusiva colección de trajes, sacos y pantalones para la mujer moderna y sofisticada</p>
+            <a href="#coleccion" class="btn-hero">Ver Colección</a>
+            <div class="scroll-indicator">
+                <p>Desliza para descubrir ↓</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colección Section -->
+    <section id="coleccion" class="section">
+        <div class="container">
+            <h2 class="section-title">👗 Nuestra Colección Exclusiva</h2>
+            <p class="section-subtitle">Prendas diseñadas para realzar tu belleza natural</p>
+            
+            <div class="products-grid">
+                <!-- Traje Elegante -->
+                <div class="product-card">
+                    <div class="product-badge">Nuevo</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Traje elegante lila">
+                    </div>
+                    <div class="product-content">
+                        <h3>Traje Elegante Lila</h3>
+                        <p class="product-description">Traje de dos piezas en tono lila pastel. Tela premium, corte perfecto.</p>
+                        <div class="product-price">
+                            <span class="current-price">$129.99</span>
+                            <span class="old-price">$159.99</span>
+                        </div>
+                        <button class="btn-product">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Saco de Oficina -->
+                <div class="product-card">
+                    <div class="product-badge">Más Vendido</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=735&q=80" alt="Saco profesional">
+                    </div>
+                    <div class="product-content">
+                        <h3>Saco Profesional</h3>
+                        <p class="product-description">Saco de oficina en rosa pastel. Perfecto para reuniones importantes.</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                            <span class="old-price">$109.99</span>
+                        </div>
+                        <button class="btn-product">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Pantalón Elegante -->
+                <div class="product-card">
+                    <div class="product-badge">-30%</div>
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/71ruOxFBGlL._AC_UY1000_.jpg" alt="Pantalón elegante">
+                    </div>
+                    <div class="product-content">
+                        <h3>Pantalón Elegante</h3>
+                        <p class="product-description">Pantalón de vestir en tono crema. Corte recto y tela fluida.</p>
+                        <div class="product-price">
+                            <span class="current-price">$69.99</span>
+                            <span class="old-price">$99.99</span>
+                        </div>
+                        <button class="btn-product">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Conjunto Completo -->
+                <div class="product-card">
+                    <div class="product-badge">Completo</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=746&q=80" alt="Conjunto completo">
+                    </div>
+                    <div class="product-content">
+                        <h3>Conjunto Completo</h3>
+                        <p class="product-description">Traje completo de tres piezas en tonos pastel. Elegancia asegurada.</p>
+                        <div class="product-price">
+                            <span class="current-price">$199.99</span>
+                            <span class="old-price">$249.99</span>
+                        </div>
+                        <button class="btn-product">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías Section -->
+    <section id="categorias" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">🎀 Nuestras Categorías</h2>
+            <p class="section-subtitle">Encuentra exactamente lo que buscas</p>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">👚</div>
+                    <h3>Trajes</h3>
+                    <p>Trajes de dos y tres piezas para ocasiones especiales y oficina.</p>
+                    <a href="#" class="category-link">Ver más →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🧥</div>
+                    <h3>Sacos y Blazers</h3>
+                    <p>Sacos elegantes que complementan cualquier atuendo.</p>
+                    <a href="#" class="category-link">Ver más →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">👖</div>
+                    <h3>Pantalones</h3>
+                    <p>Desde pantalones de vestir hasta modelos casuales elegantes.</p>
+                    <a href="#" class="category-link">Ver más →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">👗</div>
+                    <h3>Vestidos</h3>
+                    <p>Vestidos para cada ocasión, desde formales hasta casuales.</p>
+                    <a href="#" class="category-link">Ver más →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas Section -->
+    <section id="ofertas" class="section">
+        <div class="container">
+            <h2 class="section-title">💖 Ofertas Especiales</h2>
+            <p class="section-subtitle">Aprovecha nuestros descuentos por tiempo limitado</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>Primera Compra</h3>
+                    <p class="offer-price">20%<span>OFF</span></p>
+                    <p>Usa el código: <strong>LINDA20</strong></p>
+                    <button class="btn-offer">Aplicar Código</button>
+                </div>
+                
+                <div class="offer-card featured">
+                    <div class="offer-badge">Popular</div>
+                    <h3>Compra 2x1</h3>
+                    <p class="offer-price">50%<span>OFF</span></p>
+                    <p>En toda la colección de sacos</p>
+                    <button class="btn-offer">Ver Colección</button>
+                </div>
+                
+                <div class="offer-card">
+                    <h3>Envío Gratis</h3>
+                    <p class="offer-price">100%<span>FREE</span></p>
+                    <p>En compras superiores a $100</p>
+                    <button class="btn-offer">Comprar Ahora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">💬 Lo que Dicen Nuestras Clientes</h2>
+            <p class="section-subtitle">La elegancia que buscas, la calidad que mereces</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Los trajes de LINDA's son simplemente perfectos. La calidad de la tela y el corte me hacen sentir segura y elegante en cada reunión."</p>
+                    <div class="testimonial-author">
+                        <img src="https://img.freepik.com/foto-gratis/mujer-joven-hermosa-sueter-rosa-calido-aspecto-natural-sonriente-retrato-aislado-cabello-largo_285396-896.jpg?semt=ais_hybrid&w=740&q=80" alt="Maria Cortez">
+                        <div>
+                            <p class="author-name">Maria Cortez</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="quote">"Como diseñadora, valoro mucho la calidad y el diseño. LINDA's superó mis expectativas. Los pantalones tienen un corte impecable."</p>
+                    <div class="testimonial-author">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzK6h6r1jV6Z3ts5e1sZ1f6NVUhoSqGP_ktDS4xy6KHvaplrMLquFPhgPsmDmAPhrzhKA&usqp=CAU" alt="Linda Quispe">
+                        <div>
+                            <p class="author-name">Ana Lopez</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2 class="section-title">📱 Contáctanos</h2>
+            <p class="section-subtitle">¿Tienes dudas? Estamos aquí para ayudarte</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Nuestra Tienda</h4>
+                            <p>Av. de la Moda 123, Ciudad Elegante</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hola@lindasmoda.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lunes a Viernes: 9am - 8pm</p>
+                            <p>Sábados: 10am - 6pm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu email" required>
+                    <input type="tel" placeholder="Tu teléfono">
+                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">👗</span>
+                    <span class="logo-text">LINDA's</span>
+                </div>
+                <p class="footer-tagline">Elegancia, Calidad y Estilo para la Mujer Moderna</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2025 LINDA's Moda Femenina. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón "Volver Arriba" -->
+    <button class="btn-top" id="btnTop" title="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
